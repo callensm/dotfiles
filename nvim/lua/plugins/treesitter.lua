@@ -22,6 +22,7 @@ return {
         "hcl",
         "helm",
         "javascript",
+        "jsdoc",
         "json",
         "lua",
         "rust",
