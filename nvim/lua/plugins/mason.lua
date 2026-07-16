@@ -19,6 +19,7 @@ return {
         "helm-ls",
         "json-lsp",
         "lua-language-server",
+        "marksman",
         "postgres-language-server",
         "rust-analyzer",
         "terraform-ls",
@@ -32,6 +33,7 @@ return {
         "tflint",
 
         -- Utilities
+        "tfsec",
         "tree-sitter-cli",
       },
     },

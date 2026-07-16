@@ -25,6 +25,7 @@ return {
         "jsdoc",
         "json",
         "lua",
+        "markdown",
         "rust",
         "terraform",
         "toml",
