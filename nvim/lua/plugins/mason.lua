@@ -14,6 +14,7 @@ return {
         -- Language servers
         "bash-language-server",
         "docker-language-server",
+        "elixir-ls",
         "gh-actions-language-server",
         "gopls",
         "helm-ls",

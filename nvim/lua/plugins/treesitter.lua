@@ -16,6 +16,7 @@ return {
       auto_install = false, -- enable/disable automatic installation of detected languages
       ensure_installed = {
         "bash",
+        "elixir",
         "go",
         "gomod",
         "graphql",
