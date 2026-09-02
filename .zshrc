@@ -3,7 +3,7 @@
 export RUSTUP_HOME=/users/matt/.rustup
 export CARGO_HOME=/users/matt/.cargo
 export GOPATH=/users/matt/.go
-export HOMEBREW=/opt/homebrew/bin
+export HOMEBREW=/opt/homebrew/bin:/opt/homebrew/sbin
 export SOLANA=/users/matt/.local/share/solana/install/active_release/bin
 export PATH=$HOME/bin:/usr/local/bin:$CARGO_HOME/bin:$GOPATH/bin:$HOMEBREW:$SOLANA:$PATH
 
